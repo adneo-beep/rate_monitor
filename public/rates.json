@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.11.30 09:30 기준",
+  "updatedAt": "2026.11.30 10:37 기준",
   "banks": [
     {
       "id": "kb",
@@ -8,8 +8,8 @@
       "product": "KB주택담보대출 금융채5년",
       "minRate": 4.77,
       "maxRate": 6.17,
-      "minChange": -0.13,
-      "maxChange": -0.13
+      "minChange": 0.0,
+      "maxChange": 0.0
     },
     {
       "id": "shinhan",
