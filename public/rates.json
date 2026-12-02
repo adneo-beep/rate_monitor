@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.01 18:04 기준",
+  "updatedAt": "2026.12.02 09:34 기준",
   "banks": [
     {
       "id": "kb",
@@ -16,60 +16,60 @@
       "name": "신한은행",
       "colorHex": "#f97316",
       "product": "신한주택대출(아파트) 금융채(5년)",
-      "minRate": 4.32,
-      "maxRate": 5.73,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.37,
+      "maxRate": 5.78,
+      "minChange": 0.05,
+      "maxChange": 0.05
     },
     {
       "id": "hana",
       "name": "하나은행",
       "colorHex": "#14b8a6",
       "product": "하나 혼합금리 모기지론 5년물 금융채",
-      "minRate": 5.44,
-      "maxRate": 6.74,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 5.45,
+      "maxRate": 6.75,
+      "minChange": 0.01,
+      "maxChange": 0.01
     },
     {
       "id": "woori",
       "name": "우리은행",
       "colorHex": "#3b82f6",
       "product": "우리아파트론 변동금리(5년)",
-      "minRate": 4.93,
-      "maxRate": 6.13,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.95,
+      "maxRate": 6.15,
+      "minChange": 0.02,
+      "maxChange": 0.02
     },
     {
       "id": "nh",
       "name": "NH농협은행",
       "colorHex": "#22c55e",
       "product": "NH주택담보대출_5년주기형",
-      "minRate": 4.47,
-      "maxRate": 6.27,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.5,
+      "maxRate": 6.3,
+      "minChange": 0.03,
+      "maxChange": 0.03
     },
     {
       "id": "kakao",
       "name": "카카오뱅크",
       "colorHex": "#fde047",
       "product": "카카오뱅크 주담대 5년 변동",
-      "minRate": 4.786,
-      "maxRate": 6.619,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.778,
+      "maxRate": 6.611,
+      "minChange": -0.008,
+      "maxChange": -0.008
     },
     {
       "id": "kbank",
       "name": "케이뱅크",
       "colorHex": "#a78bfa",
       "product": "케이뱅크 아파트담보대출 주기형(금융채 5년)",
-      "minRate": 4.64,
-      "maxRate": 8.29,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.66,
+      "maxRate": 8.31,
+      "minChange": 0.02,
+      "maxChange": 0.02
     }
   ],
   "insurances": [
@@ -80,8 +80,8 @@
       "product": "삼성생명 주담대 (5년 주기형)",
       "minRate": 5.14,
       "maxRate": 6.64,
-      "minChange": -0.11,
-      "maxChange": -0.11
+      "minChange": 0.0,
+      "maxChange": 0.0
     },
     {
       "id": "hanwha",
@@ -2867,6 +2867,23 @@
       "kakao_max": 6.619,
       "kbank_min": 4.64,
       "kbank_max": 8.29
+    },
+    {
+      "date": "12/2",
+      "kb_min": 4.77,
+      "kb_max": 6.17,
+      "shinhan_min": 4.37,
+      "shinhan_max": 5.78,
+      "hana_min": 5.45,
+      "hana_max": 6.75,
+      "woori_min": 4.95,
+      "woori_max": 6.15,
+      "nh_min": 4.5,
+      "nh_max": 6.3,
+      "kakao_min": 4.778,
+      "kakao_max": 6.611,
+      "kbank_min": 4.66,
+      "kbank_max": 8.31
     }
   ]
 }
