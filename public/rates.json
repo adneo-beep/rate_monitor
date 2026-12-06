@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.05 11:03 기준",
+  "updatedAt": "2026.12.06 09:30 기준",
   "banks": [
     {
       "id": "kb",
@@ -2921,6 +2921,23 @@
     },
     {
       "date": "12/5",
+      "kb_min": 4.77,
+      "kb_max": 6.17,
+      "shinhan_min": 4.44,
+      "shinhan_max": 5.85,
+      "hana_min": 5.528,
+      "hana_max": 6.828,
+      "woori_min": 5.05,
+      "woori_max": 6.25,
+      "nh_min": 4.58,
+      "nh_max": 6.38,
+      "kakao_min": 4.897,
+      "kakao_max": 6.73,
+      "kbank_min": 4.72,
+      "kbank_max": 8.37
+    },
+    {
+      "date": "12/6",
       "kb_min": 4.77,
       "kb_max": 6.17,
       "shinhan_min": 4.44,
