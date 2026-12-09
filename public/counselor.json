@@ -114,19 +114,14 @@
       "colorHex": "#64748b",
       "rates": [
         {
-          "type": "6개월",
-          "sell": 5.23,
-          "lease": 5.23
-        },
-        {
           "type": "1년",
-          "sell": 5.24,
-          "lease": 5.24
+          "sell": 5.14,
+          "lease": 5.14
         },
         {
           "type": "3년",
-          "sell": 5.28,
-          "lease": 5.28
+          "sell": 5.18,
+          "lease": 5.18
         },
         {
           "type": "5년주기",
