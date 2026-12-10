@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.10 09:30 기준",
+  "updatedAt": "2026.12.10 17:34 기준",
   "banks": [
     {
       "id": "kb",
@@ -16,10 +16,10 @@
       "name": "신한은행",
       "colorHex": "#f97316",
       "product": "신한주택대출(아파트) 금융채(5년)",
-      "minRate": 4.42,
-      "maxRate": 5.83,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.37,
+      "maxRate": 5.77,
+      "minChange": -0.05,
+      "maxChange": -0.06
     },
     {
       "id": "hana",
@@ -28,8 +28,8 @@
       "product": "하나 혼합금리 모기지론 5년물 금융채",
       "minRate": 5.375,
       "maxRate": 6.675,
-      "minChange": -0.075,
-      "maxChange": -0.075
+      "minChange": 0.0,
+      "maxChange": 0.0
     },
     {
       "id": "woori",
@@ -38,8 +38,8 @@
       "product": "우리아파트론 변동금리(5년)",
       "minRate": 4.94,
       "maxRate": 6.14,
-      "minChange": -0.06,
-      "maxChange": -0.06
+      "minChange": 0.0,
+      "maxChange": 0.0
     },
     {
       "id": "nh",
@@ -48,8 +48,8 @@
       "product": "NH주택담보대출_5년주기형",
       "minRate": 4.56,
       "maxRate": 6.36,
-      "minChange": -0.04,
-      "maxChange": -0.04
+      "minChange": 0.0,
+      "maxChange": 0.0
     },
     {
       "id": "kakao",
@@ -58,8 +58,8 @@
       "product": "카카오뱅크 주담대 5년 변동",
       "minRate": 4.788,
       "maxRate": 6.621,
-      "minChange": -0.038,
-      "maxChange": -0.038
+      "minChange": 0.0,
+      "maxChange": 0.0
     },
     {
       "id": "kbank",
@@ -68,8 +68,8 @@
       "product": "케이뱅크 아파트담보대출 주기형(금융채 5년)",
       "minRate": 4.65,
       "maxRate": 8.31,
-      "minChange": -0.05,
-      "maxChange": -0.04
+      "minChange": 0.0,
+      "maxChange": 0.0
     }
   ],
   "insurances": [
@@ -3008,8 +3008,8 @@
       "date": "12/10",
       "kb_min": 4.93,
       "kb_max": 6.33,
-      "shinhan_min": 4.42,
-      "shinhan_max": 5.83,
+      "shinhan_min": 4.37,
+      "shinhan_max": 5.77,
       "hana_min": 5.375,
       "hana_max": 6.675,
       "woori_min": 4.94,
