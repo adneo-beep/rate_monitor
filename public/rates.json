@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.11 09:30 기준",
+  "updatedAt": "2026.12.11 18:51 기준",
   "banks": [
     {
       "id": "kb",
@@ -16,30 +16,30 @@
       "name": "신한은행",
       "colorHex": "#f97316",
       "product": "신한주택대출(아파트) 금융채(5년)",
-      "minRate": 4.37,
-      "maxRate": 5.77,
-      "minChange": -0.05,
-      "maxChange": -0.06
+      "minRate": 4.34,
+      "maxRate": 5.74,
+      "minChange": -0.03,
+      "maxChange": -0.03
     },
     {
       "id": "hana",
       "name": "하나은행",
       "colorHex": "#14b8a6",
       "product": "하나 혼합금리 모기지론 5년물 금융채",
-      "minRate": 5.402,
-      "maxRate": 6.702,
-      "minChange": 0.027,
-      "maxChange": 0.027
+      "minRate": 5.322,
+      "maxRate": 6.622,
+      "minChange": -0.08,
+      "maxChange": -0.08
     },
     {
       "id": "woori",
       "name": "우리은행",
       "colorHex": "#3b82f6",
       "product": "우리아파트론 변동금리(5년)",
-      "minRate": 4.94,
-      "maxRate": 6.14,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.88,
+      "maxRate": 6.08,
+      "minChange": -0.06,
+      "maxChange": -0.06
     },
     {
       "id": "nh",
@@ -48,8 +48,8 @@
       "product": "NH주택담보대출_5년주기형",
       "minRate": 4.51,
       "maxRate": 6.31,
-      "minChange": -0.05,
-      "maxChange": -0.05
+      "minChange": 0.0,
+      "maxChange": 0.0
     },
     {
       "id": "kakao",
@@ -58,8 +58,8 @@
       "product": "카카오뱅크 주담대 5년 변동",
       "minRate": 4.715,
       "maxRate": 6.548,
-      "minChange": -0.073,
-      "maxChange": -0.073
+      "minChange": 0.0,
+      "maxChange": 0.0
     },
     {
       "id": "kbank",
@@ -68,8 +68,8 @@
       "product": "케이뱅크 아파트담보대출 주기형(금융채 5년)",
       "minRate": 4.62,
       "maxRate": 8.28,
-      "minChange": -0.03,
-      "maxChange": -0.03
+      "minChange": 0.0,
+      "maxChange": 0.0
     }
   ],
   "insurances": [
@@ -3025,12 +3025,12 @@
       "date": "12/11",
       "kb_min": 4.93,
       "kb_max": 6.33,
-      "shinhan_min": 4.37,
-      "shinhan_max": 5.77,
-      "hana_min": 5.402,
-      "hana_max": 6.702,
-      "woori_min": 4.94,
-      "woori_max": 6.14,
+      "shinhan_min": 4.34,
+      "shinhan_max": 5.74,
+      "hana_min": 5.322,
+      "hana_max": 6.622,
+      "woori_min": 4.88,
+      "woori_max": 6.08,
       "nh_min": 4.51,
       "nh_max": 6.31,
       "kakao_min": 4.715,
