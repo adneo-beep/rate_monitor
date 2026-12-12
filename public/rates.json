@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.12 09:30 기준",
+  "updatedAt": "2026.12.12 19:17 기준",
   "banks": [
     {
       "id": "kb",
@@ -48,8 +48,8 @@
       "product": "NH주택담보대출_5년주기형",
       "minRate": 4.48,
       "maxRate": 6.28,
-      "minChange": -0.03,
-      "maxChange": -0.03
+      "minChange": 0.0,
+      "maxChange": 0.0
     },
     {
       "id": "kakao",
@@ -58,8 +58,8 @@
       "product": "카카오뱅크 주담대 5년 변동",
       "minRate": 4.742,
       "maxRate": 6.575,
-      "minChange": 0.027,
-      "maxChange": 0.027
+      "minChange": 0.0,
+      "maxChange": 0.0
     },
     {
       "id": "kbank",
