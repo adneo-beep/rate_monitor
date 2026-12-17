@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.16 17:58 기준",
+  "updatedAt": "2026.12.17 09:30 기준",
   "banks": [
     {
       "id": "kb",
@@ -16,60 +16,60 @@
       "name": "신한은행",
       "colorHex": "#f97316",
       "product": "신한주택대출(아파트) 금융채(5년)",
-      "minRate": 4.23,
-      "maxRate": 5.64,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.2,
+      "maxRate": 5.61,
+      "minChange": -0.03,
+      "maxChange": -0.03
     },
     {
       "id": "hana",
       "name": "하나은행",
       "colorHex": "#14b8a6",
       "product": "하나 혼합금리 모기지론 5년물 금융채",
-      "minRate": 5.274,
-      "maxRate": 6.574,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 5.232,
+      "maxRate": 6.532,
+      "minChange": -0.042,
+      "maxChange": -0.042
     },
     {
       "id": "woori",
       "name": "우리은행",
       "colorHex": "#3b82f6",
       "product": "우리아파트론 변동금리(5년)",
-      "minRate": 4.81,
-      "maxRate": 6.01,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.58,
+      "maxRate": 5.78,
+      "minChange": -0.23,
+      "maxChange": -0.23
     },
     {
       "id": "nh",
       "name": "NH농협은행",
       "colorHex": "#22c55e",
       "product": "NH주택담보대출_5년주기형",
-      "minRate": 4.42,
-      "maxRate": 6.22,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.38,
+      "maxRate": 6.18,
+      "minChange": -0.04,
+      "maxChange": -0.04
     },
     {
       "id": "kakao",
       "name": "카카오뱅크",
       "colorHex": "#fde047",
       "product": "카카오뱅크 주담대 5년 변동",
-      "minRate": 4.66,
-      "maxRate": 6.759,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.41,
+      "maxRate": 6.51,
+      "minChange": -0.25,
+      "maxChange": -0.249
     },
     {
       "id": "kbank",
       "name": "케이뱅크",
       "colorHex": "#a78bfa",
       "product": "케이뱅크 아파트담보대출 주기형(금융채 5년)",
-      "minRate": 4.53,
-      "maxRate": 8.19,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.5,
+      "maxRate": 8.16,
+      "minChange": -0.03,
+      "maxChange": -0.03
     }
   ],
   "insurances": [
@@ -3122,6 +3122,23 @@
       "kakao_max": 6.759,
       "kbank_min": 4.53,
       "kbank_max": 8.19
+    },
+    {
+      "date": "12/17",
+      "kb_min": 4.78,
+      "kb_max": 6.18,
+      "shinhan_min": 4.2,
+      "shinhan_max": 5.61,
+      "hana_min": 5.232,
+      "hana_max": 6.532,
+      "woori_min": 4.58,
+      "woori_max": 5.78,
+      "nh_min": 4.38,
+      "nh_max": 6.18,
+      "kakao_min": 4.41,
+      "kakao_max": 6.51,
+      "kbank_min": 4.5,
+      "kbank_max": 8.16
     }
   ]
 }
