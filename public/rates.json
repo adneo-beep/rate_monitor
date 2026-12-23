@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.22 10:50 기준",
+  "updatedAt": "2026.12.23 08:57 기준",
   "banks": [
     {
       "id": "kb",
@@ -56,10 +56,10 @@
       "name": "카카오뱅크",
       "colorHex": "#fde047",
       "product": "카카오뱅크 주담대 5년 변동",
-      "minRate": 4.472,
-      "maxRate": 6.571,
-      "minChange": 0.0,
-      "maxChange": 0.0
+      "minRate": 4.458,
+      "maxRate": 6.557,
+      "minChange": -0.014,
+      "maxChange": -0.014
     },
     {
       "id": "kbank",
@@ -3222,6 +3222,23 @@
       "nh_max": 6.16,
       "kakao_min": 4.472,
       "kakao_max": 6.571,
+      "kbank_min": 4.54,
+      "kbank_max": 8.2
+    },
+    {
+      "date": "12/23",
+      "kb_min": 4.66,
+      "kb_max": 6.06,
+      "shinhan_min": 4.24,
+      "shinhan_max": 5.65,
+      "hana_min": 5.321,
+      "hana_max": 6.621,
+      "woori_min": 4.63,
+      "woori_max": 5.83,
+      "nh_min": 4.36,
+      "nh_max": 6.16,
+      "kakao_min": 4.458,
+      "kakao_max": 6.557,
       "kbank_min": 4.54,
       "kbank_max": 8.2
     }
