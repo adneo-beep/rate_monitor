@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026.12.22 마감 기준",
+  "updatedAt": "2026.12.23 마감 기준",
   "rates": {
     "ktb3y": {
       "label": "국고채 3년",
-      "value": null,
-      "change": null
+      "value": 3.463,
+      "change": -0.012
     },
     "ktb10y": {
       "label": "국고채 10년",
-      "value": null,
-      "change": null
+      "value": 3.66,
+      "change": 0.009
     },
     "fin6m": {
       "label": "금융채 6개월",
-      "value": null,
-      "change": null
+      "value": 3.827,
+      "change": -0.016
     },
     "fin1y": {
       "label": "금융채 1년",
-      "value": null,
-      "change": null
+      "value": 3.806,
+      "change": -0.017
     },
     "fin3y": {
       "label": "금융채 3년",
-      "value": null,
-      "change": null
+      "value": 3.841,
+      "change": -0.003
     },
     "fin5y": {
       "label": "금융채 5년",
-      "value": null,
-      "change": null
+      "value": 3.897,
+      "change": 0.006
     }
   }
 }
