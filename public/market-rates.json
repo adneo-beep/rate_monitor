@@ -3,32 +3,32 @@
   "rates": {
     "ktb3y": {
       "label": "국고채 3년",
-      "value": 3.47,
+      "value": null,
       "change": null
     },
     "ktb10y": {
       "label": "국고채 10년",
-      "value": 3.627,
+      "value": null,
       "change": null
     },
     "fin6m": {
       "label": "금융채 6개월",
-      "value": 3.784,
+      "value": null,
       "change": null
     },
     "fin1y": {
       "label": "금융채 1년",
-      "value": 3.781,
+      "value": null,
       "change": null
     },
     "fin3y": {
       "label": "금융채 3년",
-      "value": 3.833,
+      "value": null,
       "change": null
     },
     "fin5y": {
       "label": "금융채 5년",
-      "value": 3.876,
+      "value": null,
       "change": null
     }
   }
